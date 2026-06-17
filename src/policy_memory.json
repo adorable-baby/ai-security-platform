@@ -1,0 +1,191 @@
+{
+  "time_policies": [
+    {
+      "policy_name": "Working hours",
+      "start_time": "09:00",
+      "end_time": "18:00",
+      "timestamp": "",
+      "analyzed_at": "2026-06-14 14:58:46"
+    },
+    {
+      "policy_name": "Lunch break",
+      "start_time": "12:00",
+      "end_time": "13:00",
+      "timestamp": "Jan 15 12:00:01",
+      "analyzed_at": "2026-06-14 14:59:15"
+    },
+    {
+      "policy_name": "Night time security policy",
+      "start_time": "23:00",
+      "end_time": "06:00",
+      "timestamp": "Jan 15 23:00:01",
+      "analyzed_at": "2026-06-14 15:00:54"
+    }
+  ],
+  "traffic_data": [
+    {
+      "type": "rate_info",
+      "app": "",
+      "ip": "",
+      "rate": "2500 KB/s",
+      "limit": "",
+      "timestamp": "Jan 15 12:05:00",
+      "analyzed_at": "2026-06-14 14:59:15"
+    },
+    {
+      "type": "rate_info",
+      "app": "",
+      "ip": "192.168.1.110",
+      "rate": "",
+      "limit": "",
+      "timestamp": "",
+      "analyzed_at": "2026-06-14 14:59:43"
+    }
+  ],
+  "throttle_records": [
+    {
+      "action": "THROTTLE",
+      "ip": "192.168.1.105",
+      "app": "",
+      "detail": "2025-01-15 10:00:15 traffic shaper: THROTTLE applied - 192.168.1.105 limited to 100KB/s",
+      "timestamp": "",
+      "analyzed_at": "2026-06-14 14:58:08"
+    },
+    {
+      "action": "ALLOW",
+      "ip": "192.168.1.88",
+      "app": "HTTP",
+      "detail": "2025-01-15 09:30:02 app_control: HTTP/HTTPS traffic from 192.168.1.88 - ALLOW",
+      "timestamp": "",
+      "analyzed_at": "2026-06-14 14:58:46"
+    },
+    {
+      "action": "ALLOW",
+      "ip": "",
+      "app": "",
+      "detail": "Jan 15 12:00:02 firewall: Policy: Lunch Break - YouTube access ALLOWED",
+      "timestamp": "Jan 15 12:00:02",
+      "analyzed_at": "2026-06-14 14:59:15"
+    },
+    {
+      "action": "ALLOW",
+      "ip": "",
+      "app": "",
+      "detail": "Jan 15 12:00:03 firewall: Policy: Lunch Break - Netflix access ALLOWED",
+      "timestamp": "Jan 15 12:00:03",
+      "analyzed_at": "2026-06-14 14:59:15"
+    },
+    {
+      "action": "ALLOW",
+      "ip": "",
+      "app": "",
+      "detail": "Jan 15 12:00:04 firewall: Policy: Lunch Break - Bilibili access ALLOWED",
+      "timestamp": "Jan 15 12:00:04",
+      "analyzed_at": "2026-06-14 14:59:15"
+    },
+    {
+      "action": "ALLOW",
+      "ip": "",
+      "app": "",
+      "detail": "Jan 15 12:05:00 traffic_shaper: Video streaming detected - current rate 2500KB/s, policy ALLOW (午休)",
+      "timestamp": "Jan 15 12:05:00",
+      "analyzed_at": "2026-06-14 14:59:15"
+    },
+    {
+      "action": "THROTTLE",
+      "ip": "192.168.1.110",
+      "app": "",
+      "detail": "2025-01-15 16:30:05 traffic_shaper: Rate 192.168.1.110=620KB/s -> THROTTLE to 100KB/s",
+      "timestamp": "",
+      "analyzed_at": "2026-06-14 14:59:43"
+    },
+    {
+      "action": "THROTTLE",
+      "ip": "192.168.1.111",
+      "app": "",
+      "detail": "2025-01-15 16:30:05 traffic_shaper: Rate 192.168.1.111=450KB/s -> THROTTLE to 100KB/s",
+      "timestamp": "",
+      "analyzed_at": "2026-06-14 14:59:43"
+    },
+    {
+      "action": "THROTTLE",
+      "ip": "192.168.1.112",
+      "app": "",
+      "detail": "2025-01-15 16:30:05 traffic_shaper: Rate 192.168.1.112=780KB/s -> THROTTLE to 100KB/s",
+      "timestamp": "",
+      "analyzed_at": "2026-06-14 14:59:43"
+    },
+    {
+      "action": "BLOCK",
+      "ip": "192.168.1.120",
+      "app": "BT/P2P",
+      "detail": "Jan 15 23:00:02 firewall: Non-business hours - BT/P2P traffic BLOCKED from 192.168.1.120",
+      "timestamp": "Jan 15 23:00:02",
+      "analyzed_at": "2026-06-14 15:00:54"
+    },
+    {
+      "action": "BLOCK",
+      "ip": "192.168.1.120",
+      "app": "SSH",
+      "detail": "Jan 15 23:00:03 firewall: Non-business hours - SSH/FTP external access BLOCKED from 192.168.1.120",
+      "timestamp": "Jan 15 23:00:03",
+      "analyzed_at": "2026-06-14 15:00:54"
+    },
+    {
+      "action": "BLOCK",
+      "ip": "192.168.1.121",
+      "app": "",
+      "detail": "Jan 15 23:00:04 firewall: Non-business hours - Unknown application from 192.168.1.121 BLOCKED",
+      "timestamp": "Jan 15 23:00:04",
+      "analyzed_at": "2026-06-14 15:00:54"
+    },
+    {
+      "action": "ALLOW",
+      "ip": "192.168.1.10",
+      "app": "SSH",
+      "detail": "Jan 15 23:05:00 firewall: Exception - Admin 192.168.1.10 SSH access ALLOWED (运维豁免)",
+      "timestamp": "Jan 15 23:05:00",
+      "analyzed_at": "2026-06-14 15:00:54"
+    },
+    {
+      "action": "ALLOW",
+      "ip": "",
+      "app": "",
+      "detail": "2025-01-15 14:30:02 time_policy: Working hours (09:00-18:00) - WeChat ALLOWED",
+      "timestamp": "",
+      "analyzed_at": "2026-06-16 21:57:24"
+    },
+    {
+      "action": "BLOCK",
+      "ip": "",
+      "app": "",
+      "detail": "2025-01-15 14:35:02 time_policy: Working hours - uTorrent BLOCKED (违反企业策略)",
+      "timestamp": "",
+      "analyzed_at": "2026-06-16 21:57:24"
+    },
+    {
+      "action": "BLOCK",
+      "ip": "192.168.1.200",
+      "app": "",
+      "detail": "2025-01-15 14:35:03 traffic_shaper: ACTION - uTorrent traffic BLOCKED from 192.168.1.200",
+      "timestamp": "",
+      "analyzed_at": "2026-06-16 21:57:24"
+    },
+    {
+      "action": "THROTTLE",
+      "ip": "",
+      "app": "",
+      "detail": "2025-01-15 14:40:02 time_policy: Working hours - YouTube THROTTLE to 500KB/s (部分允许)",
+      "timestamp": "",
+      "analyzed_at": "2026-06-16 21:57:24"
+    }
+  ],
+  "attack_stats": {
+    "sql_injection": 6,
+    "brute_force": 0,
+    "ddos": 4,
+    "suspicious_port": 53
+  },
+  "analysis_count": 24,
+  "last_update": "2026-06-16 21:57:27"
+}

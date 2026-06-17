@@ -1,0 +1,6 @@
+{
+    "bindings": {
+        "192.168.1.100\t": "AA:BB:CC:DD:EE:11"
+    },
+    "blacklist_ip": []
+}

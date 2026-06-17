@@ -1,0 +1,97 @@
+{
+  "time_policies": [
+    {
+      "policy_name": "Working hours",
+      "start_time": "09:00",
+      "end_time": "18:00",
+      "timestamp": "Jan 15 09:00:01",
+      "analyzed_at": "2026-06-14 11:48:22"
+    },
+    {
+      "policy_name": "Lunch break",
+      "start_time": "12:00",
+      "end_time": "13:30",
+      "timestamp": "Jan 15 12:30:01",
+      "analyzed_at": "2026-06-14 11:48:22"
+    }
+  ],
+  "traffic_data": [
+    {
+      "type": "monitor",
+      "app": "BT/P2P",
+      "ip": "192.168.1.50",
+      "rate": "",
+      "limit": "",
+      "timestamp": "Jan 15 14:00:01",
+      "analyzed_at": "2026-06-14 11:48:41"
+    },
+    {
+      "type": "rate_info",
+      "app": "",
+      "ip": "",
+      "rate": "150 KB/s",
+      "limit": "100 KB/s",
+      "timestamp": "Jan 15 14:00:02",
+      "analyzed_at": "2026-06-14 11:48:41"
+    },
+    {
+      "type": "rate_info",
+      "app": "",
+      "ip": "",
+      "rate": "300 KB/s",
+      "limit": "100 KB/s",
+      "timestamp": "Jan 15 15:00:02",
+      "analyzed_at": "2026-06-14 11:48:41"
+    }
+  ],
+  "throttle_records": [
+    {
+      "action": "ALLOW",
+      "ip": "",
+      "app": "HTTP",
+      "detail": "Jan 15 09:00:02 policy action: ALLOW - HTTP/HTTPS allowed for work",
+      "timestamp": "Jan 15 09:00:02",
+      "analyzed_at": "2026-06-14 11:48:22"
+    },
+    {
+      "action": "ALLOW",
+      "ip": "",
+      "app": "Skype",
+      "detail": "Jan 15 12:30:02 policy action: ALLOW - Skype allowed during lunch",
+      "timestamp": "Jan 15 12:30:02",
+      "analyzed_at": "2026-06-14 11:48:22"
+    },
+    {
+      "action": "THROTTLE",
+      "ip": "",
+      "app": "BT/P2P",
+      "detail": "Jan 15 14:00:03 traffic shaper: ACTION - THROTTLE BT/P2P traffic to 100KB/s",
+      "timestamp": "Jan 15 14:00:03",
+      "analyzed_at": "2026-06-14 11:48:41"
+    },
+    {
+      "action": "THROTTLE",
+      "ip": "",
+      "app": "",
+      "detail": "Jan 15 15:00:03 traffic shaper: ACTION - THROTTLE BitTorrent to 100KB/s",
+      "timestamp": "Jan 15 15:00:03",
+      "analyzed_at": "2026-06-14 11:48:41"
+    },
+    {
+      "action": "THROTTLE",
+      "ip": "192.168.1.50",
+      "app": "BT/P2P",
+      "detail": "Jan 15 14:00:03 traffic shaper: ACTION - THROTTLE BT/P2P traffic from 192.168.1.50 to 100KB/s",
+      "timestamp": "Jan 15 14:00:03",
+      "analyzed_at": "2026-06-14 12:48:51"
+    }
+  ],
+  "attack_stats": {
+    "sql_injection": 4,
+    "brute_force": 0,
+    "ddos": 0,
+    "suspicious_port": 0
+  },
+  "analysis_count": 12,
+  "last_update": "2026-06-14 12:52:22"
+}
